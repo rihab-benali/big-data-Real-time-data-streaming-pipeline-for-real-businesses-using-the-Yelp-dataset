@@ -1,0 +1,86 @@
+############################
+# OS & Editor files
+############################
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+############################
+# Big Data / Spark / Hadoop
+############################
+spark-warehouse/
+*.jar
+hadoop-data/
+tmp/
+
+############################
+# Jupyter Notebooks
+############################
+.ipynb_checkpoints/
+
+############################
+# Logs & runtime files
+############################
+logs/
+*.log
+
+############################
+# Data files (DO NOT PUSH BIG DATA)
+############################
+data/
+output/
+results/
+*.csv
+*.tsv
+*.parquet
+*.avro
+*.orc
+*.json
+*.xml
+
+############################
+# Kafka / Airflow
+############################
+kafka-logs/
+airflow/logs/
+airflow/__pycache__/
+
+############################
+# ML models
+############################
+models/
+*.pkl
+*.joblib
+*.h5
+
+############################
+# Environment & secrets
+############################
+.env
+.env.*
+
+############################
+# Misc
+############################
+*.tmp
+*.bak
